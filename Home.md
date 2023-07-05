@@ -1,1 +1,1 @@
-Welcome to the 18-HealthTrack wiki!
+Welcome to the HealthTrack wiki!
